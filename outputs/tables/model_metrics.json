@@ -1,0 +1,6 @@
+{
+  "accuracy": 0.8029,
+  "f1_score": 0.5604,
+  "roc_auc": 0.8322,
+  "baseline_default_rate": 0.2659
+}

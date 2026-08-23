@@ -1,0 +1,9 @@
+feature,coefficient
+current_utilization_pct,0.867
+months_past_due_history,0.732
+employment_type_Self-Employed,-0.644
+employment_type_Salaried,-0.618
+employment_type_Unemployed,0.42
+num_late_payments_12m,0.332
+income,-0.257
+age,0.061

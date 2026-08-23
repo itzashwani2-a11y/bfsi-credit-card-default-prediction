@@ -1,0 +1,4 @@
+income_band,customers,default_rate_pct
+High (60K+),3823,21.84
+Mid (20K-60K),8501,26.31
+Low (<20K),2676,34.23
